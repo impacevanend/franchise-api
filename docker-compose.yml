@@ -1,0 +1,24 @@
+services:
+
+  app:
+    build: .
+    container_name: franchise-api
+    ports:
+      - "8080:8080"
+    environment:
+
+      - SPRING_DATA_MONGODB_URI=mongodb://mongo:27017/franchise_db
+    depends_on:
+      - mongo
+
+
+  mongo:
+    image: mongo:latest
+    container_name: franchise-mongo
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo_data:/data/db
+
+volumes:
+  mongo_data:

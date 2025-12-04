@@ -1,0 +1,30 @@
+# Java y Maven
+target/
+*.class
+*.jar
+*.war
+*.ear
+*.log
+
+# Archivos de IntelliJ---
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# Archivos de Eclipse / VS Code ---
+.classpath
+.project
+.settings/
+.vscode/
+bin/
+
+# --- Archivos del Sistema Operativo ---
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# --- Archivos temporales o logs de Docker ---
+*.log
+!src/main/resources/*.log
