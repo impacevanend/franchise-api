@@ -1,6 +1,6 @@
 # Franchise API
 
-Bienvenido a la solución de la prueba técnica para Backend Developer. Este proyecto es una API REST robusta diseñada para gestionar la estructura jerárquica de franquicias, sus sucursales y el inventario de productos.
+Este proyecto es una API REST robusta diseñada para gestionar la estructura jerárquica de franquicias, sus sucursales y el inventario de productos.
 
 El objetivo principal fue entregar una aplicación lista para producción, fácil de desplegar y con una arquitectura limpia que facilite su mantenimiento.
 
